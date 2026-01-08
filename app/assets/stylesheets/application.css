@@ -14,9 +14,9 @@
  *= require_self
  */
 
-
  .container {
-  margin: 10px 15px;
+  margin: 10px;
+  margin-inline: 20px;
  }
 
  h1 {
@@ -24,13 +24,21 @@
  }
 
  #answer {
-  margin-left: 25px;
+  display: flex;
+  margin-left: 5px;
   margin-top: 20px;
+  margin-bottom: 30px;
  }
 
  #response {
+  display: flex;
   margin-left: 5px;
   margin-top: 20px;
-  padding-left: 20px;
   background-color: lightyellow;
+  margin-bottom: 30px;
+ }
+
+ .block {
+  background-color: lightgray;
+  width: 5px;
  }
